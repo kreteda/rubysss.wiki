@@ -1,3 +1,16 @@
+''' dekaracja zmiennych 
+
+3.class #=> Fixnum
+3.0.class #=> Float
+"Hello".class #=> String
+'hi'.class #=> String
+
+
+
+
+
+''' tablice
+
 # This is an array
 array = [1, 2, 3, 4, 5] #=> [1, 2, 3, 4, 5]
 
@@ -59,3 +72,63 @@ new_hash.keys #=> [:defcon, :action]
 # Check existence of keys and values in hash
 new_hash.has_key?(:defcon) #=> true
 new_hash.has_value?(3) #=> true
+
+
+''' warunki
+
+if true
+  'if statement'
+elsif false
+  'else if, optional'
+else
+  'else, also optional'
+end
+
+for counter in 1..5
+  puts "iteration #{counter}"
+end
+
+
+''' pętle na tablicy
+
+array.each do |element|
+  puts "#{element} is part of the array"
+end
+hash.each do |key, value|
+  puts "#{key} is #{value}"
+end
+
+counter = 1
+while counter <= 5 do
+  puts "iteration #{counter}"
+  counter += 1
+end
+
+
+
+'''' case
+
+
+case grade
+when 'A'
+  puts 'Way to go kiddo'
+when 'B'
+  puts 'Better luck next time'
+when 'C'3.class #=> Fixnum
+3.0.class #=> Float
+"Hello".class #=> String
+'hi'.class #=> String
+  puts 'You can do better'
+when 'D'
+  puts 'Scraping through'
+when 'F'
+  puts 'You failed!'
+else
+  puts 'Alternative grading system, eh?'
+end
+
+
+
+
+
+
